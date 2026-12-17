@@ -9,3 +9,6 @@ output.bak/
 .purmeta/
 .purs-repl
 .DS_Store
+
+.cache/
+tmp/
